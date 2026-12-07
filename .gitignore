@@ -1,0 +1,10 @@
+.venv/
+build/
+__pycache__/
+*.pyc
+*.db
+*.db.before-import
+*.jks
+*.keystore
+*.apk
+*.aab

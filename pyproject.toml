@@ -1,0 +1,23 @@
+[project]
+name = "word-retrieval"
+version = "0.5.0"
+requires-python = ">=3.10"
+dependencies = [
+  "flet==1.1.4",
+  "flet-audio-recorder==1.1.4",
+  "sherpa-onnx==2.0.1",
+  "certifi",
+]
+
+[tool.flet]
+product = "Word Retrieval"
+# org and the project name form the app's permanent ID. Do not change them
+# after you start playing, or Android treats it as a different app.
+org = "com.wordretrieval"
+build_number = 5
+
+[tool.flet.app]
+path = "src"
+
+[tool.flet.android.permission]
+"android.permission.RECORD_AUDIO" = true
